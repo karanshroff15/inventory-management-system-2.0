@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+inventory.db
+*.db
+*.pdf
+data/
+invoices/
+backups/
+dist/
+build/
+*.spec
+installer/Output/
